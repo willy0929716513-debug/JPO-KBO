@@ -1,13 +1,8 @@
 {
-  "generated_at": "2027-01-01T09:34:24.492068+00:00",
+  "generated_at": "2027-01-01T09:39:43.186981+00:00",
   "watchlist_size": 60,
-  "successful": 59,
-  "errors": [
-    {
-      "symbol": "0050.TW",
-      "error": "no usable OHLCV data (2429 rows)"
-    }
-  ],
+  "successful": 60,
+  "errors": [],
   "market_sentiment": {
     "crypto_fear_greed": {
       "value": 19,
@@ -2804,6 +2799,215 @@
         "score": -0.333,
         "bullish_count": 0,
         "bearish_count": 1
+      },
+      "market_open": false
+    },
+    {
+      "symbol": "0050.TW",
+      "asset_class": "taiwan",
+      "last_price": 90.9000015258789,
+      "change_pct": -0.66,
+      "as_of": "2026-12-31 00:00:00",
+      "regime": {
+        "state": "bear_trend",
+        "trend_strength_adx": 25.38,
+        "volatility_percentile": 0.813,
+        "direction": -1
+      },
+      "signal": {
+        "symbol": "0050.TW",
+        "final_action": "SELL",
+        "confidence": 0.193,
+        "price": 90.900002,
+        "stop_loss": 96.997016,
+        "take_profit": 78.705973,
+        "regime": "bear_trend",
+        "votes": [
+          {
+            "symbol": "0050.TW",
+            "strategy": "trend_following",
+            "action": "SELL",
+            "confidence": 0.554,
+            "price": 90.900002,
+            "stop_loss": 96.997016,
+            "take_profit": 78.705973,
+            "reasons": [
+              "EMA20 < EMA50 (downtrend)",
+              "ADX=25.4 >= 20.0 (strong trend)",
+              "SuperTrend direction bearish"
+            ],
+            "timestamp": null,
+            "weight": 1.5
+          },
+          {
+            "symbol": "0050.TW",
+            "strategy": "mean_reversion",
+            "action": "HOLD",
+            "confidence": 0.3,
+            "price": 90.900002,
+            "stop_loss": null,
+            "take_profit": null,
+            "reasons": [
+              "No mean-reversion extreme detected"
+            ],
+            "timestamp": null,
+            "weight": 0.3
+          },
+          {
+            "symbol": "0050.TW",
+            "strategy": "breakout",
+            "action": "HOLD",
+            "confidence": 0.3,
+            "price": 90.900002,
+            "stop_loss": null,
+            "take_profit": null,
+            "reasons": [
+              "No confirmed channel breakout"
+            ],
+            "timestamp": null,
+            "weight": 1.2
+          },
+          {
+            "symbol": "0050.TW",
+            "strategy": "momentum",
+            "action": "HOLD",
+            "confidence": 0.3,
+            "price": 90.900002,
+            "stop_loss": null,
+            "take_profit": null,
+            "reasons": [
+              "No fresh momentum crossover"
+            ],
+            "timestamp": null,
+            "weight": 1.3
+          }
+        ]
+      },
+      "decision_engine": {
+        "symbol": "0050.TW",
+        "action": "SELL",
+        "confidence": 0.193,
+        "vetoed": false,
+        "opinions": [
+          {
+            "agent": "technical_agent",
+            "lean": -0.193,
+            "confidence": 0.193,
+            "veto": false,
+            "reasons": [
+              "Regime=bear_trend",
+              "Combined strategy action=SELL"
+            ]
+          },
+          {
+            "agent": "macro_agent",
+            "lean": 0.0,
+            "confidence": 0.0,
+            "veto": false,
+            "reasons": [
+              "No macro/sentiment data available (optional FRED_API_KEY not configured)"
+            ]
+          },
+          {
+            "agent": "risk_agent",
+            "lean": 0.0,
+            "confidence": 0.0,
+            "veto": false,
+            "reasons": [
+              "No risk limits breached"
+            ]
+          }
+        ]
+      },
+      "risk_status": {
+        "current_drawdown_pct": -0.05,
+        "drawdown_circuit_breaker_tripped": false,
+        "halted": false,
+        "breached": [],
+        "daily_pnl_pct": 0.04,
+        "weekly_pnl_pct": 0.03,
+        "monthly_pnl_pct": 0.03
+      },
+      "backtest": {
+        "trend_following": {
+          "total_return_pct": 22.04,
+          "cagr_pct": 2.09,
+          "sharpe_ratio": -0.03,
+          "sortino_ratio": -0.039,
+          "calmar_ratio": 0.057,
+          "mar_ratio": 0.057,
+          "omega_ratio": 1.047,
+          "sqn": 0.644,
+          "max_drawdown_pct": -36.45,
+          "win_rate_pct": 42.52,
+          "profit_factor": 1.137,
+          "expectancy": 280.15,
+          "recovery_factor": 0.605,
+          "num_trades": 127
+        },
+        "mean_reversion": {
+          "total_return_pct": -27.71,
+          "cagr_pct": -3.31,
+          "sharpe_ratio": -1.223,
+          "sortino_ratio": -1.626,
+          "calmar_ratio": -0.099,
+          "mar_ratio": -0.099,
+          "omega_ratio": 0.748,
+          "sqn": -2.254,
+          "max_drawdown_pct": -33.57,
+          "win_rate_pct": 12.5,
+          "profit_factor": 0.351,
+          "expectancy": -1071.77,
+          "recovery_factor": -0.826,
+          "num_trades": 24
+        },
+        "breakout": {
+          "total_return_pct": 58.57,
+          "cagr_pct": 4.9,
+          "sharpe_ratio": 0.128,
+          "sortino_ratio": 0.174,
+          "calmar_ratio": 0.22,
+          "mar_ratio": 0.22,
+          "omega_ratio": 1.102,
+          "sqn": 1.162,
+          "max_drawdown_pct": -22.25,
+          "win_rate_pct": 42.61,
+          "profit_factor": 1.294,
+          "expectancy": 627.78,
+          "recovery_factor": 2.633,
+          "num_trades": 115
+        },
+        "momentum": {
+          "total_return_pct": 30.66,
+          "cagr_pct": 2.81,
+          "sharpe_ratio": -0.061,
+          "sortino_ratio": -0.085,
+          "calmar_ratio": 0.091,
+          "mar_ratio": 0.091,
+          "omega_ratio": 1.088,
+          "sqn": 1.014,
+          "max_drawdown_pct": -31.0,
+          "win_rate_pct": 47.62,
+          "profit_factor": 1.258,
+          "expectancy": 417.91,
+          "recovery_factor": 0.989,
+          "num_trades": 105
+        }
+      },
+      "feature_count": 114,
+      "indicators": {
+        "rsi_14": 48.4,
+        "macd_hist": 0.6106,
+        "sma_20": 90.335,
+        "sma_50": 95.273,
+        "volume_ratio": 0.39,
+        "atr_pct": 3.35
+      },
+      "news": [],
+      "news_sentiment": {
+        "score": 0.0,
+        "bullish_count": 0,
+        "bearish_count": 0
       },
       "market_open": false
     },
@@ -12975,7 +13179,7 @@
     {
       "symbol": "BTC/USDT",
       "asset_class": "crypto",
-      "last_price": 49534.9,
+      "last_price": 49534.8,
       "change_pct": 0.3,
       "as_of": "2027-01-01 00:00:00",
       "regime": {
@@ -12988,7 +13192,7 @@
         "symbol": "BTC/USDT",
         "final_action": "HOLD",
         "confidence": 0.133,
-        "price": 49534.9,
+        "price": 49534.8,
         "stop_loss": null,
         "take_profit": null,
         "regime": "high_volatility",
@@ -12998,9 +13202,9 @@
             "strategy": "trend_following",
             "action": "SELL",
             "confidence": 0.531,
-            "price": 49534.9,
-            "stop_loss": 54339.900689,
-            "take_profit": 39924.898621,
+            "price": 49534.8,
+            "stop_loss": 54339.800689,
+            "take_profit": 39924.798621,
             "reasons": [
               "EMA20 < EMA50 (downtrend)",
               "ADX=23.1 >= 20.0 (strong trend)",
@@ -13014,7 +13218,7 @@
             "strategy": "mean_reversion",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 49534.9,
+            "price": 49534.8,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13028,7 +13232,7 @@
             "strategy": "breakout",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 49534.9,
+            "price": 49534.8,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13042,7 +13246,7 @@
             "strategy": "momentum",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 49534.9,
+            "price": 49534.8,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13111,7 +13315,7 @@
           "max_drawdown_pct": -20.71,
           "win_rate_pct": 54.55,
           "profit_factor": 2.283,
-          "expectancy": 3545.64,
+          "expectancy": 3545.67,
           "recovery_factor": 1.829,
           "num_trades": 11
         },
@@ -13132,7 +13336,7 @@
           "num_trades": 4
         },
         "breakout": {
-          "total_return_pct": 41.01,
+          "total_return_pct": 41.02,
           "cagr_pct": 33.47,
           "sharpe_ratio": 1.011,
           "sortino_ratio": 1.604,
@@ -13143,7 +13347,7 @@
           "max_drawdown_pct": -20.72,
           "win_rate_pct": 63.64,
           "profit_factor": 2.23,
-          "expectancy": 3852.2,
+          "expectancy": 3852.22,
           "recovery_factor": 1.979,
           "num_trades": 11
         },
@@ -13159,7 +13363,7 @@
           "max_drawdown_pct": -38.92,
           "win_rate_pct": 11.11,
           "profit_factor": 0.131,
-          "expectancy": -3994.04,
+          "expectancy": -3994.02,
           "recovery_factor": -0.943,
           "num_trades": 9
         }
@@ -13167,9 +13371,9 @@
       "feature_count": 114,
       "indicators": {
         "rsi_14": 49.0,
-        "macd_hist": 841.7811,
-        "sma_20": 47484.88,
-        "sma_50": 53141.184,
+        "macd_hist": 841.7747,
+        "sma_20": 47484.875,
+        "sma_50": 53141.182,
         "volume_ratio": 0.17,
         "atr_pct": 4.85
       },
@@ -13184,20 +13388,20 @@
     {
       "symbol": "ETH/USDT",
       "asset_class": "crypto",
-      "last_price": 1608.48,
-      "change_pct": 0.56,
+      "last_price": 1610.32,
+      "change_pct": 0.67,
       "as_of": "2027-01-01 00:00:00",
       "regime": {
         "state": "range_bound",
         "trend_strength_adx": 18.84,
-        "volatility_percentile": 0.643,
+        "volatility_percentile": 0.647,
         "direction": 1
       },
       "signal": {
         "symbol": "ETH/USDT",
         "final_action": "HOLD",
         "confidence": 0.0,
-        "price": 1608.48,
+        "price": 1610.32,
         "stop_loss": null,
         "take_profit": null,
         "regime": "range_bound",
@@ -13207,7 +13411,7 @@
             "strategy": "trend_following",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 1608.48,
+            "price": 1610.32,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13221,7 +13425,7 @@
             "strategy": "mean_reversion",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 1608.48,
+            "price": 1610.32,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13235,7 +13439,7 @@
             "strategy": "breakout",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 1608.48,
+            "price": 1610.32,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13249,7 +13453,7 @@
             "strategy": "momentum",
             "action": "HOLD",
             "confidence": 0.3,
-            "price": 1608.48,
+            "price": 1610.32,
             "stop_loss": null,
             "take_profit": null,
             "reasons": [
@@ -13307,19 +13511,19 @@
       },
       "backtest": {
         "trend_following": {
-          "total_return_pct": 62.47,
-          "cagr_pct": 50.33,
-          "sharpe_ratio": 1.127,
-          "sortino_ratio": 1.921,
-          "calmar_ratio": 2.352,
-          "mar_ratio": 2.352,
-          "omega_ratio": 1.297,
-          "sqn": 1.573,
+          "total_return_pct": 62.29,
+          "cagr_pct": 50.19,
+          "sharpe_ratio": 1.124,
+          "sortino_ratio": 1.917,
+          "calmar_ratio": 2.345,
+          "mar_ratio": 2.345,
+          "omega_ratio": 1.296,
+          "sqn": 1.567,
           "max_drawdown_pct": -21.4,
           "win_rate_pct": 66.67,
-          "profit_factor": 3.56,
-          "expectancy": 7057.48,
-          "recovery_factor": 2.919,
+          "profit_factor": 3.553,
+          "expectancy": 7036.96,
+          "recovery_factor": 2.91,
           "num_trades": 9
         },
         "mean_reversion": {
@@ -13373,10 +13577,10 @@
       },
       "feature_count": 114,
       "indicators": {
-        "rsi_14": 55.1,
-        "macd_hist": 19.9617,
-        "sma_20": 1522.1035,
-        "sma_50": 1588.7366,
+        "rsi_14": 55.3,
+        "macd_hist": 20.0791,
+        "sma_20": 1522.1955,
+        "sma_50": 1588.7734,
         "volume_ratio": 0.13,
         "atr_pct": 5.01
       },
@@ -13413,9 +13617,9 @@
       "zscore": 0.0,
       "hedge_ratio": 0.0,
       "cointegrated": false,
-      "p_value": 0.8114,
+      "p_value": 0.8141,
       "reasons": [
-        "Pair failed cointegration test (p=0.811 >= 0.05); spread is not statistically mean-reverting, skipping"
+        "Pair failed cointegration test (p=0.814 >= 0.05); spread is not statistically mean-reverting, skipping"
       ]
     },
     {
